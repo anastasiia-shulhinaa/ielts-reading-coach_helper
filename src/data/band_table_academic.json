@@ -1,0 +1,7 @@
+{
+ "source": "Indicative IELTS Academic Reading conversion (raw score out of 40 -> band), as published in IELTS preparation materials (e.g. ielts.org: 15 = 5.0, 23 = 6.0, 30 = 7.0, 35 = 8.0). Prepared by hand; official papers can vary slightly, so results are ESTIMATES.",
+ "min_raw_for_band": [
+  [39, 9.0], [37, 8.5], [35, 8.0], [33, 7.5], [30, 7.0], [27, 6.5], [23, 6.0],
+  [19, 5.5], [15, 5.0], [13, 4.5], [10, 4.0], [8, 3.5], [6, 3.0], [4, 2.5], [0, 0.0]
+ ]
+}

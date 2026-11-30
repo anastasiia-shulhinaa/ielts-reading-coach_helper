@@ -1,0 +1,23 @@
+# secrets & local env — never in the repo
+.env
+.env.*
+*.env
+*.pem
+*.key
+# ...but the template with empty values is committed so others know what to set
+!.env.example
+
+# junk
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+venv/
+dist/
+build/
+
+# runtime files — page copies and the server's saved history
+src/scratch/
+src/state/
+src/.playwright-mcp/
